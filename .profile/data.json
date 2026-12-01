@@ -1,5 +1,5 @@
 {
- "key": "702588ef",
+ "key": "17fc2f0f",
  "stars": 27,
  "contributions": 706,
  "repos": 28,
@@ -118,9 +118,13 @@
    {
     "c": 2,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -137,7 +141,7 @@
    "url": "https://github.com/zenfyrdev/bootloader-unlock-wall-of-shame",
    "text": "Keeping track of companies that \"care about your data 🥺\"",
    "fork": false,
-   "stars": 5771,
+   "stars": 5776,
    "language": null,
    "topics": [
     "android",
@@ -157,7 +161,7 @@
    "url": "https://github.com/imputnet/helium",
    "text": "Private, fast, and honest web browser",
    "fork": false,
-   "stars": 23216,
+   "stars": 23231,
    "language": "C++",
    "topics": [
     "browser",
@@ -171,7 +175,7 @@
    "url": "https://github.com/MetrolistGroup/Metrolist",
    "text": "Material Design YouTube Music client for Android, iOS and desktop",
    "fork": false,
-   "stars": 15470,
+   "stars": 15504,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -206,7 +210,7 @@
    "url": "https://github.com/exteraless/exteraless",
    "text": "Some client for Telegram",
    "fork": false,
-   "stars": 611,
+   "stars": 614,
    "language": "Java",
    "topics": []
   },
