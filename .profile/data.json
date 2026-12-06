@@ -1,5 +1,5 @@
 {
- "key": "14352479",
+ "key": "14ed9789",
  "stars": 28,
  "contributions": 713,
  "repos": 29,
@@ -153,7 +153,7 @@
    "url": "https://github.com/imputnet/helium",
    "text": "Private, fast, and honest web browser",
    "fork": false,
-   "stars": 23416,
+   "stars": 23426,
    "language": "C++",
    "topics": [
     "browser",
@@ -167,7 +167,7 @@
    "url": "https://github.com/MetrolistGroup/Metrolist",
    "text": "Material Design YouTube Music client for Android, iOS and desktop",
    "fork": false,
-   "stars": 15856,
+   "stars": 15873,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -202,7 +202,7 @@
    "url": "https://github.com/exteraless/exteraless",
    "text": "Some client for Telegram",
    "fork": false,
-   "stars": 629,
+   "stars": 630,
    "language": "Java",
    "topics": []
   },
