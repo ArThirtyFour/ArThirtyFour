@@ -1,25 +1,25 @@
 {
- "key": "d8f310c6",
+ "key": "d0eb00f7",
  "stars": 28,
- "contributions": 717,
+ "contributions": 714,
  "repos": 30,
  "followers": 30,
  "languages": [
+  [
+   "Python",
+   740698
+  ],
   [
    "C",
    641104
   ],
   [
-   "Python",
-   258400
-  ],
-  [
    "CSS",
-   175432
+   177945
   ],
   [
    "JavaScript",
-   122077
+   139213
   ],
   [
    "Lua",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 1,
     "day": 13,
     "today": true
    },
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 33
  },
  "pins": [
@@ -133,7 +133,7 @@
    "url": "https://github.com/zenfyrdev/bootloader-unlock-wall-of-shame",
    "text": "Keeping track of companies that \"care about your data 🥺\"",
    "fork": false,
-   "stars": 5826,
+   "stars": 5827,
    "language": null,
    "topics": [
     "android",
@@ -153,7 +153,7 @@
    "url": "https://github.com/imputnet/helium",
    "text": "Private, fast, and honest web browser",
    "fork": false,
-   "stars": 23710,
+   "stars": 23735,
    "language": "C++",
    "topics": [
     "browser",
@@ -167,7 +167,7 @@
    "url": "https://github.com/MetrolistGroup/Metrolist",
    "text": "Material Design YouTube Music client for Android, iOS and desktop",
    "fork": false,
-   "stars": 16136,
+   "stars": 16170,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -202,7 +202,7 @@
    "url": "https://github.com/exteraless/exteraless",
    "text": "Some client for Telegram",
    "fork": false,
-   "stars": 638,
+   "stars": 642,
    "language": "Java",
    "topics": []
   },
@@ -385,7 +385,7 @@
    "name": "MXU-modules",
    "url": "https://github.com/ArThirtyFour/MXU-modules",
    "text": "Official MXUserbot modules repo | by @Pashahatsune",
-   "fork": true,
+   "fork": false,
    "stars": 0,
    "language": "Python",
    "topics": []
@@ -403,7 +403,7 @@
    "name": "MXUserbot",
    "url": "https://github.com/ArThirtyFour/MXUserbot",
    "text": "Matrix UserBot!",
-   "fork": true,
+   "fork": false,
    "stars": 0,
    "language": "Python",
    "topics": []
