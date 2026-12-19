@@ -1,9 +1,9 @@
 {
- "key": "664761c8",
+ "key": "3700aacb",
  "stars": 29,
  "contributions": 836,
  "repos": 30,
- "followers": 31,
+ "followers": 30,
  "languages": [
   [
    "Python",
@@ -177,7 +177,7 @@
    "url": "https://github.com/imputnet/helium",
    "text": "Private, fast, and honest web browser",
    "fork": false,
-   "stars": 24009,
+   "stars": 24017,
    "language": "C++",
    "topics": [
     "browser",
@@ -191,7 +191,7 @@
    "url": "https://github.com/MetrolistGroup/Metrolist",
    "text": "Material Design YouTube Music client for Android, iOS and desktop",
    "fork": false,
-   "stars": 16372,
+   "stars": 16382,
    "language": "Kotlin",
    "topics": [
     "android",
