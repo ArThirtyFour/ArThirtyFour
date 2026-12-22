@@ -1,7 +1,7 @@
 {
- "key": "16bfa588",
+ "key": "d05eb8de",
  "stars": 29,
- "contributions": 1050,
+ "contributions": 1051,
  "repos": 30,
  "followers": 30,
  "languages": [
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 2,
     "day": 21,
     "today": false
    },
@@ -141,7 +141,7 @@
    "url": "https://github.com/zenfyrdev/bootloader-unlock-wall-of-shame",
    "text": "Keeping track of companies that \"care about your data 🥺\"",
    "fork": false,
-   "stars": 5919,
+   "stars": 5921,
    "language": null,
    "topics": [
     "android",
@@ -161,7 +161,7 @@
    "url": "https://github.com/imputnet/helium",
    "text": "Private, fast, and honest web browser",
    "fork": false,
-   "stars": 24124,
+   "stars": 24142,
    "language": "C++",
    "topics": [
     "browser",
@@ -175,7 +175,7 @@
    "url": "https://github.com/MetrolistGroup/Metrolist",
    "text": "Material Design YouTube Music client for Android, iOS and desktop",
    "fork": false,
-   "stars": 16493,
+   "stars": 16503,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -191,21 +191,6 @@
    ]
   },
   {
-   "name": "windose20",
-   "url": "https://github.com/ArThirtyFour/windose20",
-   "text": "KDE Plasma in Style Needy Girl Overdose",
-   "fork": false,
-   "stars": 10,
-   "language": null,
-   "topics": [
-    "kde",
-    "kde-plasma",
-    "linux",
-    "needy-girl-overdose",
-    "needy-streamer-overload"
-   ]
-  },
-  {
    "name": "exteraless",
    "url": "https://github.com/exteraless/exteraless",
    "text": "Some client for Telegram",
@@ -215,19 +200,27 @@
    "topics": []
   },
   {
-   "name": "NeedyWebUI",
-   "url": "https://github.com/ArThirtyFour/NeedyWebUI",
-   "text": "Port UI from Needy Streamer Overload in Web",
+   "name": "dubias",
+   "url": "https://github.com/Ikaleio/dubias",
+   "text": "Model fingerprint detection with a shared Web and Bun CLI reference bank",
    "fork": false,
-   "stars": 9,
-   "language": "CSS",
+   "stars": 6522,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "core",
+   "url": "https://github.com/needy-rs/core",
+   "text": "Rofl port NSO to Rust.",
+   "fork": false,
+   "stars": 4,
+   "language": "Rust",
    "topics": [
-    "css",
     "needy-girl-overdose",
     "needy-streamer-overload",
-    "style",
-    "ui",
-    "ui-design"
+    "porting-game",
+    "rust",
+    "needy-rs"
    ]
   }
  ],
