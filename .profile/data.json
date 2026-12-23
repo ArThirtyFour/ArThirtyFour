@@ -1,5 +1,5 @@
 {
- "key": "f25854de",
+ "key": "bae0e762",
  "stars": 29,
  "contributions": 1203,
  "repos": 30,
@@ -145,7 +145,7 @@
    "url": "https://github.com/zenfyrdev/bootloader-unlock-wall-of-shame",
    "text": "Keeping track of companies that \"care about your data 🥺\"",
    "fork": false,
-   "stars": 5924,
+   "stars": 5923,
    "language": null,
    "topics": [
     "android",
@@ -165,7 +165,7 @@
    "url": "https://github.com/imputnet/helium",
    "text": "Private, fast, and honest web browser",
    "fork": false,
-   "stars": 24199,
+   "stars": 24225,
    "language": "C++",
    "topics": [
     "browser",
@@ -179,7 +179,7 @@
    "url": "https://github.com/MetrolistGroup/Metrolist",
    "text": "Material Design YouTube Music client for Android, iOS and desktop",
    "fork": false,
-   "stars": 16547,
+   "stars": 16562,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -199,7 +199,7 @@
    "url": "https://github.com/exteraless/exteraless",
    "text": "Some client for Telegram",
    "fork": false,
-   "stars": 667,
+   "stars": 668,
    "language": "Java",
    "topics": []
   },
@@ -208,7 +208,7 @@
    "url": "https://github.com/Ikaleio/dubias",
    "text": "Model fingerprint detection with a shared Web and Bun CLI reference bank",
    "fork": false,
-   "stars": 6903,
+   "stars": 6988,
    "language": "TypeScript",
    "topics": []
   },
